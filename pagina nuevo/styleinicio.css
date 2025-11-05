@@ -1,0 +1,71 @@
+/* styles.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+font-size:20px;
+}
+
+header {
+  background-color: #222;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  padding: 0;
+  margin: 0.5em 0 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  text-align: center;
+  padding: 2em;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+
+/* Carrusel */
+.carrusel {
+  overflow: hidden;
+  width: 100%;
+  background-color: #eee;
+  padding: 1em 0;
+}
+
+.imagenes {
+  display: flex;
+  gap: 1em;
+  animation: deslizar 10s linear infinite;
+}
+
+.imagenes img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Animación */
+@keyframes deslizar {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+transform: translateX(-100%);
+  }
+}
