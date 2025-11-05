@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #950033;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.catalogo {
+  padding: 20px;
+}
+
+.producto {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+font-size:20px;
+}
+
+
+.producto img {
+  width: 200px;
+  height: auto;
+
+
+}
+
+button {
+  background-color: #950033;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e91e63;
+}
+
+
+
+
+
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+
+.carrito {
+  margin-top: 2em;
+  background-color: pink;
+  padding: 1em;
+}
+
+footer {
+  background-color:black ;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  margin-top: 2em;
+}
+<!
+.producto {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.redes-sociales {
+  margin-top: 1em;
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.redes-sociales img {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.3s ease;
+}
+
+.redes-sociales img:hover {
+  transform: scale(1.2);
+}

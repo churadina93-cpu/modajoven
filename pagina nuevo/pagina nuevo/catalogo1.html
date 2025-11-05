@@ -1,0 +1,229 @@
+  <!DOCTYPE html>
+<html lang="es">
+  	<head>
+
+		<title> CATALOGO</title>
+<link rel="stylesheet" href="style1.css">
+
+  	</head>
+
+	<body>
+		<header>
+		<h1>"MODA JOVEN"</h1>
+<h1>CATALOGO</h1>
+
+<nav>
+			<ul>
+				<li><a href="inicio1.html">inicio</a></li>
+				<li><a href="#">catalogo</a></li>
+				
+			</ul>
+		</nav>
+		</header>
+		<main>
+<p> Te ofrecemos prendas de vestir, a tu gusto, comodos, de diferentes colores, vestidos elegantes, tenemos de diferentes tallas, al gusto del cliente para damas y varones. </p>
+			<section class="catalogo">
+			<h2>Catalogo de prendas de vestir para Dama</h2>
+
+				<div class="producto">
+					<img src="vestido casual.jpg" alt="vestido">
+					<img src="vestido_lado.jpg" alt="vestido de lado">
+					<img src="arriba_vestido.jpg" alt="vestido de frontal">
+				<p>Vestido casual elegante de color piel a un precio accesible - Bs 220 </p>
+
+					<button onclick="agregarAlCarrito('vestido casual')">Agregar al carrito</button>
+				</div>
+			</section>
+	<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="vestido azul.jpg" alt="vestido">
+				<p>Vestido elegante de color azul electrico a un precio accesible - Bs 280 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<!prenda de vestir 1
+
+<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="vestido_rosado.jpg" alt="vestido rosado">
+					<img src="vestido_atras.jpg" alt="vestido atras">
+				<p>Vestido elegante de color rosado  a un precio accesible - Bs 350 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<!numero2
+<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="vestido_rojo.jpg" alt="vestido rojo">
+					
+				<p>Vestido elegante de color rojo  a un precio accesible - Bs 400 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<!numero3
+<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="fanda.jpg" alt="fanda">
+					
+				<p>falda corta de color negro  a un precio accesible - Bs 100 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<!numero4
+<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="chamara_negro.jpg" alt="chamarra_negro">
+					
+				<p>chamarra  de color negro  a un precio económico - Bs 150 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<!numero5
+<section class="catalogo">
+
+
+				<div class="producto">
+					<img src="chamarra_cafe.jpg" alt="chamarra cafe">
+					
+				<p>chamarra  de color cafe claro a un precio económico - Bs 250  </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+
+
+
+
+
+<section class="catalogo">
+			<h2>Catalogo de prendas de vestir para varones</h2>
+
+				<div class="producto">
+					<img src="camiseta.jpg" alt="camiseta">
+				<p>camiseta elegante de color negro a un precio agradable - Bs 330 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="pantalon.jpg" alt="pantalon">
+				<p>pantalon jeans elegante de color plomo claro  a un precio satisfactorio - Bs 150 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="polera.jpg" alt="polera">
+				<p>Polera de color negro a un precio económico - Bs 90 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="chamara.jpg" alt="chamarra">
+				<p>Chamarra elegante de color negro a un precio satisfactorio - Bs 180 </p>
+
+					<button onclick="agregarAlCarrito()">Agregar al carrito</button>
+				</div>
+			</section>
+
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="chamarra_escolar.jpg" alt="chamarra_escolar">
+				<p>Chamarra escolar de color cafe claro con mangas blancas a un precio económico  - Bs 100 </p>
+
+					<button onclick="agregarAlCarrito('chamarra_escolar')">Agregar al carrito</button>
+				</div>
+			</section>
+
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="camisa_fuego.jpg" alt="camisa_fuego">
+				<p>Camisa de color negro a un precio  excelente - Bs 150 </p>
+
+					<button onclick="agregarAlCarrito('camisa fuego')">Agregar al carrito</button>
+				</div>
+			</section>
+
+<section class="catalogo">
+
+				<div class="producto">
+					<img src="deportivo.jpg" alt="deportivo">
+				<p>Deportivo de Real Madrid de color negro a un precio accesible - Bs 350 </p>
+
+					<button onclick="agregarAlCarrito('deportivo')"> Agregar al carrito </button>
+				</div>
+			</section>
+
+
+
+<!--carrito-->
+ <section class="carrito">
+    
+  <h2>Carrito de Compras</h2>
+      <ul id="lista-carrito"></ul>
+<button onclick="simularPago()">Finalizar compra</button>
+
+    </section>
+
+<section class="contacto">
+  <h2>Contáctanos</h2>
+  <form onsubmit="enviarFormulario(event)">
+    <label>Nombre:</label>
+    <input type="text" required />
+    <label>Email:</label>
+    <input type="email" required />
+    <label>Mensaje:</label>
+    <textarea required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+
+
+		
+		</main>
+<footer>
+    <p> 2025 Moda Joven </p>
+<p> Direccion municipio de Caranavi- departamento La Paz - Bolivia </p>
+
+  <div class="redes-sociales">
+    <a href="https://www.facebook.com/silviaroxana.chacollacatunta" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
+    </a>
+   
+    <a href="https://wa.me/59163262322" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+    </a>
+  </div>
+  </footer>
+
+  <!-- Enlace al archivo JavaScript -->
+  <script src="scri.js"></script>
+	</body>
+</html>
